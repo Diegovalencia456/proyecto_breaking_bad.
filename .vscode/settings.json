@@ -1,0 +1,21 @@
+{
+
+  // Windows (XAMPP):
+  "php.validate.executablePath": "C:/xampp/php/php.exe",
+  "phpserver.phpPath": "C:/xampp/php/php.exe",
+
+  // Configuración del servidor PHP
+  "phpserver.port": 3000,
+  "phpserver.browser": "chrome",
+
+  // Configuración del editor
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.php": "php"
+  },
+
+  // Excluir carpetas del explorador
+  "files.exclude": {
+    "**/.git": true
+  }
+}

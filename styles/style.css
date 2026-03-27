@@ -1,0 +1,810 @@
+
+/* ── RESET BASICO ── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: #27ae60;
+}
+
+/* ── HEADER ── */
+header {
+  background-color: #222222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+header .subtitulo {
+  font-size: 14px;
+  color: #aaaaaa;
+}
+
+/* ── PANTALLA API KEY ── */
+#seccion-apikey {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 30px 16px;
+}
+
+.card-apikey {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.card-apikey h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.card-apikey p {
+  color: #666666;
+  font-size: 14px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.fila-input {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fila-input input {
+  flex: 1;
+  min-width: 200px;
+  padding: 9px 12px;
+  font-size: 14px;
+  border: 1px solid #cccccc;
+}
+
+.fila-input button {
+  padding: 9px 22px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.fila-input button:hover {
+  background-color: #219a52;
+}
+
+.texto-error {
+  color: red;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* ── MENU DE NAVEGACION ── */
+#menu {
+  background-color: #333333;
+  padding: 8px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+}
+
+#menu button {
+  background-color: #555555;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 3px;
+}
+
+#menu button:hover {
+  background-color: #777777;
+}
+
+#menu button.activo {
+  background-color: #27ae60;
+}
+
+/* ── AREA DE CONTENIDO ── */
+#area-contenido {
+  background-color: white;
+  padding: 20px;
+  margin: 12px auto;
+  border: 1px solid #cccccc;
+  width: 100%;
+  max-width: 1200px;
+  min-height: 400px;
+}
+
+/* ── TITULOS DE SECCION ── */
+#area-contenido h2 {
+  color: #222222;
+  border-bottom: 2px solid #27ae60;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+#area-contenido h3 {
+  color: #444444;
+  margin: 16px 0 10px;
+  font-size: 17px;
+}
+
+/* ── TABLA DE INFORMACION ── */
+.tabla-info {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+}
+
+.tabla-info td {
+  padding: 9px 12px;
+  border: 1px solid #dddddd;
+  font-size: 14px;
+}
+
+.tabla-info td:first-child {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  width: 170px;
+  color: #555555;
+}
+
+/* ── POSTER DE LA SERIE ── */
+.poster-serie {
+  float: right;
+  width: 160px;
+  margin: 0 0 12px 16px;
+  border: 2px solid #cccccc;
+}
+
+/* ── GRID DE ACTORES ── */
+.grid-actores {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card-actor {
+  text-align: center;
+  border: 1px solid #eeeeee;
+  padding: 10px 6px;
+  background-color: #fafafa;
+}
+
+.card-actor img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #cccccc;
+  margin-bottom: 6px;
+}
+
+.card-actor .nombre {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+
+.card-actor .personaje {
+  font-size: 11px;
+  color: #888888;
+}
+
+/* ── BOTONES DE TEMPORADA ── */
+.contenedor-temporadas {
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.btn-temporada {
+  padding: 7px 14px;
+  background-color: #eeeeee;
+  border: 1px solid #cccccc;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 3px;
+}
+
+.btn-temporada:hover,
+.btn-temporada.activo {
+  background-color: #27ae60;
+  color: white;
+  border-color: #27ae60;
+}
+
+/* ── CARD DE EPISODIO ── */
+.card-episodio {
+  border: 1px solid #dddddd;
+  padding: 12px;
+  margin-bottom: 10px;
+  background-color: #fafafa;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.card-episodio img {
+  width: 140px;
+  min-width: 140px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid #cccccc;
+}
+
+.card-episodio .info-ep .titulo {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.card-episodio .info-ep .meta {
+  font-size: 12px;
+  color: #888888;
+  margin-bottom: 5px;
+}
+
+.card-episodio .info-ep .descripcion {
+  font-size: 13px;
+  color: #555555;
+  line-height: 1.4;
+}
+
+/* ── GRID DE SERIES ── */
+.grid-series {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 14px;
+}
+
+.card-serie {
+  border: 1px solid #dddddd;
+  background-color: #fafafa;
+  text-align: center;
+  padding: 6px;
+}
+
+.card-serie img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.card-serie .nombre {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+
+.card-serie .meta {
+  font-size: 11px;
+  color: #888888;
+}
+
+.card-serie .rating {
+  font-size: 12px;
+  color: #e67e22;
+}
+
+/* ── CHIPS DE GENEROS ── */
+.lista-generos {
+  margin-bottom: 16px;
+  line-height: 2;
+}
+
+.chip-genero {
+  display: inline-block;
+  background-color: #eeeeee;
+  border: 1px solid #cccccc;
+  padding: 5px 12px;
+  margin: 3px;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 3px;
+}
+
+.chip-genero:hover {
+  background-color: #27ae60;
+  color: white;
+  border-color: #27ae60;
+}
+
+.chip-genero.bb {
+  background-color: #27ae60;
+  color: white;
+  border-color: #219a52;
+}
+
+/* ── BUSCADOR ── */
+.buscador {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.buscador input {
+  flex: 1;
+  min-width: 200px;
+  padding: 8px 12px;
+  border: 1px solid #cccccc;
+  font-size: 14px;
+}
+
+.buscador button {
+  padding: 8px 18px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.buscador button:hover {
+  background-color: #219a52;
+}
+
+.sugerencias {
+  font-size: 13px;
+  color: #888888;
+  margin-bottom: 16px;
+}
+
+.sugerencias a {
+  color: #27ae60;
+  text-decoration: none;
+  margin: 0 4px;
+}
+
+/* ── GRID DE PERSONAS ── */
+.grid-personas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.card-persona {
+  border: 1px solid #dddddd;
+  padding: 12px 8px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #fafafa;
+}
+
+.card-persona:hover {
+  background-color: #f0fff4;
+  border-color: #27ae60;
+}
+
+.card-persona img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #cccccc;
+  margin-bottom: 6px;
+}
+
+.card-persona .nombre {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+
+.card-persona .rol {
+  font-size: 11px;
+  color: #888888;
+}
+
+/* ── DETALLE PERSONA ── */
+.detalle-persona {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.detalle-persona img {
+  width: 150px;
+  min-width: 150px;
+  border: 2px solid #cccccc;
+}
+
+.detalle-persona .info {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* ── GRID DE VIDEOS ── */
+.grid-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card-video {
+  border: 1px solid #dddddd;
+  background-color: #fafafa;
+  overflow: hidden;
+}
+
+.card-video img {
+  width: 100%;
+  display: block;
+}
+
+.card-video .info-video {
+  padding: 8px 10px;
+}
+
+.card-video .info-video p {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.card-video .info-video .tipo {
+  font-size: 12px;
+  color: #888888;
+}
+
+.card-video a {
+  display: block;
+  text-align: center;
+  background-color: #cc0000;
+  color: white;
+  padding: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.card-video a:hover {
+  background-color: #aa0000;
+}
+
+/* ── BOTON VOLVER ── */
+.btn-volver {
+  padding: 7px 16px;
+  background-color: #eeeeee;
+  border: 1px solid #cccccc;
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 16px;
+  border-radius: 3px;
+}
+
+.btn-volver:hover {
+  background-color: #dddddd;
+}
+
+/* ── LOADING Y ERROR ── */
+.loading {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 15px;
+  color: #888888;
+}
+
+.error {
+  background-color: #ffe0e0;
+  border: 1px solid #ffaaaa;
+  padding: 12px;
+  color: #cc0000;
+  font-size: 14px;
+  border-radius: 3px;
+}
+
+/* ── FOOTER ── */
+footer {
+  background-color: #222222;
+  color: #aaaaaa;
+  text-align: center;
+  padding: 14px;
+  font-size: 13px;
+  margin-top: auto;
+}
+
+footer a {
+  color: #27ae60;
+}
+
+/* ── CLEARFIX ── */
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* RESPONSIVE — 352px a 480px
+   Smartphones pequeños */
+
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  header .subtitulo {
+    font-size: 12px;
+  }
+
+  #menu button {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+
+  #area-contenido {
+    padding: 14px 12px;
+    margin: 8px;
+  }
+
+  #area-contenido h2 {
+    font-size: 17px;
+  }
+
+  /* Poster va arriba, no a la derecha */
+  .poster-serie {
+    float: none;
+    display: block;
+    width: 120px;
+    margin: 0 auto 14px auto;
+  }
+
+  /* Tabla de info en stack */
+  .tabla-info td {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-info td:first-child {
+    width: 100%;
+    border-bottom: none;
+    padding-bottom: 2px;
+  }
+
+  /* Actores: 2 por fila */
+  .grid-actores {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Episodio: imagen arriba */
+  .card-episodio {
+    flex-direction: column;
+  }
+
+  .card-episodio img {
+    width: 100%;
+    min-width: unset;
+    height: auto;
+  }
+
+  /* Series: 2 por fila */
+  .grid-series {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Personas: 2 por fila */
+  .grid-personas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Videos: 1 por fila */
+  .grid-videos {
+    grid-template-columns: 1fr;
+  }
+
+  /* Detalle persona en columna */
+  .detalle-persona {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .detalle-persona img {
+    width: 120px;
+    min-width: unset;
+  }
+
+  .card-apikey {
+    padding: 20px 14px;
+  }
+
+  .fila-input {
+    flex-direction: column;
+  }
+
+  .fila-input input {
+    min-width: unset;
+    width: 100%;
+  }
+}
+
+
+/* RESPONSIVE — 481px a 768px
+   Tablets y smartphones grandes */
+@media (min-width: 481px) and (max-width: 768px) {
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  #menu button {
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+
+  #area-contenido {
+    padding: 18px 16px;
+    margin: 10px;
+  }
+
+  /* Poster mas pequeño */
+  .poster-serie {
+    width: 130px;
+  }
+
+  /* Actores: 3 por fila */
+  .grid-actores {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Episodio: imagen a la izquierda pero mas pequeña */
+  .card-episodio img {
+    width: 110px;
+    min-width: 110px;
+    height: 70px;
+  }
+
+  /* Series: 3 por fila */
+  .grid-series {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Personas: 3 por fila */
+  .grid-personas {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Videos: 1 por fila */
+  .grid-videos {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/*  RESPONSIVE — 769px a 920px
+   Laptops y tablets en landscape */
+@media (min-width: 769px) and (max-width: 920px) {
+
+  #area-contenido {
+    padding: 20px;
+    margin: 10px auto;
+  }
+
+  /* Actores: 4 por fila */
+  .grid-actores {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Series: 4 por fila */
+  .grid-series {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Personas: 4 por fila */
+  .grid-personas {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Videos: 2 por fila */
+  .grid-videos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* RESPONSIVE — 921px a 1279px
+   Escritorios pequeños */
+@media (min-width: 921px) and (max-width: 1279px) {
+
+  #area-contenido {
+    padding: 24px;
+    margin: 12px auto;
+  }
+
+  /* Actores: 5 por fila */
+  .grid-actores {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  /* Series: 5 por fila */
+  .grid-series {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  /* Personas: 5 por fila */
+  .grid-personas {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  /* Videos: 2 por fila */
+  .grid-videos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* RESPONSIVE — 1280px en adelante
+   Monitores y escritorios grandes */
+@media (min-width: 1280px) {
+
+  header h1 {
+    font-size: 32px;
+  }
+
+  #area-contenido {
+    padding: 30px;
+    margin: 16px auto;
+  }
+
+  #area-contenido h2 {
+    font-size: 22px;
+  }
+
+  /* Actores: 6 por fila */
+  .grid-actores {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  /* Series: 6 por fila */
+  .grid-series {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  /* Personas: 6 por fila */
+  .grid-personas {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  /* Videos: 3 por fila */
+  .grid-videos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .poster-serie {
+    width: 200px;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    // PHP Server: corre el proyecto con clic derecho → "PHP Server: Serve Project"
+    "brapifra.phpserver",
+
+    // Resaltado de sintaxis y autocompletado PHP
+    "bmewburn.vscode-intelephense-client",
+
+    // Resaltado de HTML dentro de PHP
+    "rifi2k.format-html-in-php"
+  ]
+}

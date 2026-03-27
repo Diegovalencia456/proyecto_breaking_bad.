@@ -1,0 +1,17 @@
+{
+  "name": "Breaking Bad TMDB Explorer",
+  "short_name": "Breaking Bad",
+  "description": "Explorador de la API de TMDB para la serie Breaking Bad",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0f0f0",
+  "theme_color": "#222222",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
